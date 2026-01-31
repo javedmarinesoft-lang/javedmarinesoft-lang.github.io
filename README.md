@@ -1,64 +1,83 @@
-# Javed Marinelang
-- Joined GitHub 4 years ago  
-- Followed by 0 users  
-- 0 Repositories  
-- Prefer MIT license  
-- 0 Releases  
-- 0 Package  
-- 0 GB used  
-- 0 added, 0 removed  
+# 👋 Hi, I'm Javed Marinelang
 
-## Coding habits and recent activity
-Commit activity per time of the day
+🚀 **Full Stack Developer** | 🌊 **Marine Software Specialist** | 💻 **Open Source Enthusiast**
 
 ---
 
-## GitHub Metrics
-Using lowlighter/metrics
+## 📈 GitHub Analytics
 
-![Metrics](https://metrics.lecoq.io/javedmarinesoft-lang)
-
-- Developer Program Member  
-
----
-
-## Commits
-- **0** Contributions  
-- **100** Performance  
-- **100** Accessibility  
-- **100** Best Practices  
-- **100** SEO  
+| Stat | Value |
+|------|-------|
+| **Public Repos** | 0 |
+| **Followers** | 0 |
+| **Following** | 0 |
+| **Account Age** | New account |
+| **Preferred License** | MIT |
 
 ---
 
-## Contributors Calendar
-- Current streak: 0 days  
-- ~0 commits per day  
+## 🛠️ Tech Stack
+
+**Languages:**
+- JavaScript/TypeScript
+- Python
+- C++
+- SQL
+- HTML/CSS
+- PowerShell
+
+**Frameworks:**
+- Vue.js
+- React
+- Node.js
+- Express
+
+**Tools:**
+- Git & GitHub
+- Docker
+- VS Code
+- Postman
 
 ---
 
-## Suggested Tracks
-- From Apple Music  
-- Bipolar Nightmare  
-- Kepu Hoashi  
-- Mutter  
-- Rammstein  
+## 📊 GitHub Stats
+
+<div align="center">
+  
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=javedmarinesoft-lang&show_icons=true&theme=dark)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=javedmarinesoft-lang&layout=compact&theme=dark)
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=javedmarinesoft-lang&theme=dark)
+
+</div>
 
 ---
 
-## Most Used Languages
-- JavaScript  
-- Python  
-- HTML/CSS  
-- TypeScript  
-- SQL  
-- Bash  
+## 🎵 Currently Listening
+- Bipolar Nightmare
+- Kepu Hoashi
+- Mutter by Rammstein
+- From Apple Music
 
 ---
 
-## Current Projects
-- Setting up GitHub profile  
-- Learning new technologies  
-- Building portfolio projects  
-- Updated just now  
-- 0 done · 1 doing · 3 todo
+## 📫 Connect With Me
+
+- **GitHub**: [@javedmarinesoft-lang](https://github.com/javedmarinesoft-lang)
+- **Portfolio**: [https://javedmarinesoft-lang.github.io](https://javedmarinesoft-lang.github.io)
+- **Email**: [Add your email]
+
+---
+
+## 🔧 Current Projects
+
+| Project | Status | Description |
+|---------|--------|-------------|
+| Portfolio Website | 🚧 In Progress | Building my personal portfolio |
+| Learning Vue.js | 📚 Learning | Mastering Vue.js framework |
+| GitHub Profile | ✅ Completed | This awesome profile! |
+
+---
+
+⭐ *From [javedmarinesoft-lang](https://github.com/javedmarinesoft-lang)*
